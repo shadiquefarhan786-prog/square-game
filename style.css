@@ -1,0 +1,16 @@
+ .out{
+    display: flex;
+    justify-content: center;
+ }
+.box{
+    border: solid black 2px;
+    height: 100px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    margin: 2px;
+    align-items: center;
+}
+ 
+ 
+
